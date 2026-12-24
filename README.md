@@ -40,7 +40,7 @@
 | [西游云](#4-西游云) | ¥9 | 月付 | 120 GB/月 | [查看套餐](https://e.xiyou666.xyz/?code=6QV5l9nT) |
 | [夜煞云](#5-夜煞云) | ¥10 | 月付 | 138 GB/30天 | [查看套餐](https://mm.goyesha.com/#/register?code=CqIFYauc) |
 | [智联网络](#6-智联网络) | ¥10 | 30天 | 未列明（标准档） | [查看套餐](https://a.zlwl.org/auth/register?code=vw4bEq) |
-| [山水云](#7-山水云) | ¥12 | 月付 | 100 GB/月 | [查看套餐](https://216.236.63.231/#/register?code=Fj5nMMFK) |
+| [山水云](#7-山水云) | ¥12 | 月付 | 100 GB/月 | [查看套餐](https://ss1.jghjbj.com/#/register?invite_code=Fj5nMMFK) |
 | [超实惠加速](#8-超实惠加速) | ¥15 | 月付 | 400 GB/月 | [查看套餐](https://cshjc.net/register?code=IT1H2XNo) |
 | [FlyBit](#9-flybit) | ¥15 | 月付 | 128 GiB/月 | [查看套餐](https://goflybit.com/register?code=bI8axzN2k3) |
 | [乌龟云](#10-乌龟云) | ¥28.8 | 月付 | 200 GB/月 | [查看套餐](https://wuguijiasu.com/#/login?code=Ld9SHVnT) |
@@ -187,7 +187,7 @@
 
 ### 7. 山水云
 
-**购买入口：[查看 山水云 套餐](https://216.236.63.231/#/register?code=Fj5nMMFK)**
+**购买入口：[查看 山水云 套餐](https://ss1.jghjbj.com/#/register?invite_code=Fj5nMMFK)**
 
 | 实付 | 付款周期 | 流量额度 |
 |---:|---|---|
